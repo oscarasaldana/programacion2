@@ -100,6 +100,7 @@ istream & operator >> (ifstream &archAtenciones, struct Atencion &atencion) {
 }
 
 char *leerCadenaCaracteres(ifstream &arch, char delim) {
+    
     char cadena[30], *ptrCadena;
 
     arch.getline(cadena,60,delim);
