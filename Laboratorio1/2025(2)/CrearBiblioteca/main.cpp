@@ -1,20 +1,16 @@
-#include <fstream>
-
-#include "biblioteca/operadoresSobrecargados.h"
-#include "biblioteca/Estructuras.h"
+#include <iostream>
 
 using namespace std;
 
+/*
+  Esta parte del proyecto sirve para sobrecargar tus operadores
+  asi que dentro de este main.cpp no deberia de haber nada a
+  menos de que el problema te exija que dejes prueba de que tus
+  operadores funcionen bien sino no es necesario utilizar o crear
+  algo dentro de este main.cpp.
+*/
+
 int main() {
-
-    ifstream archAlumnos, archCursos, archMatriculas;
-    ofstream archReporte;
-
-    cargarArchivo("CarpetaDeDatos/Alumnos.csv",archAlumnos);
-    cargarArchivo("CarpetaDeDatos/Cursos.csv",archCursos);
-    cargarArchivo("CarpetaDeDatos/Matricula.csv",archMatriculas);
-    crearArchivo("CarpetaDeReportes/Reporte.txt",archReporte);
-
 
     return 0;
 }
