@@ -11,7 +11,7 @@ void operator ! (CadenaCaracteres &cadena) {
 
 void operator <= (CadenaCaracteres &cadena, const char *cadenaCaracter) {
 
-    cadena.cadena = new char[strlen(cadenaCaracter) + 1];
+    cadena.cadena = new char [strlen(cadenaCaracter) + 1];
     cadena.longitud = strlen(cadenaCaracter) + 1;
     cadena.capacidad = strlen(cadenaCaracter);
     strcpy(cadena.cadena,cadenaCaracter);
@@ -53,7 +53,7 @@ void operator += (CadenaCaracteres &cadena, const char *cadenaCaracter) {
 
     char *ptrCadena;
 
-    ptrCadena = new char[strlen(cadena.cadena) + 1];
+    ptrCadena = new char [strlen(cadena.cadena) + 1];
     strcpy(ptrCadena,cadena.cadena);
     delete cadena.cadena;
     espacioEstructura = strlen(ptrCadena);
@@ -75,7 +75,7 @@ bool operator += (CadenaCaracteres &cadena1, CadenaCaracteres &cadena2) {
     char *ptrCadena;
 
     if (!cadena1.cadena) return false;
-    ptrCadena = new char[strlen(cadena1.cadena) + 1];
+    ptrCadena = new char [strlen(cadena1.cadena) + 1];
     strcpy(ptrCadena,cadena1.cadena);
     delete cadena1.cadena;
     espacioCadena1 = strlen(cadena1.cadena);
@@ -87,6 +87,7 @@ bool operator += (CadenaCaracteres &cadena1, CadenaCaracteres &cadena2) {
     strcat(cadena1.cadena,cadena2.cadena);
     cadena1.longitud = espacioTotal + 1;
     cadena1.capacidad = espacioTotal;
+    
     return true;
 
 }
