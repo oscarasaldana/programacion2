@@ -1,19 +1,15 @@
-#include <iostream>
-
-#include "biblioteca/Estructuras.h"
-#include "biblioteca/funciones.h"
-
-using namespace std;
+#include "Modulo/Biblioteca/Utilidades.h"
+#include "Modulo/Biblioteca/Funciones.h"
 
 int main() {
 
-    struct Alumnos arrAlumnos[100] {};
-    struct Cursos arrCursos[50] {};
+    Alumno alumnos[150] {};
+    Curso cursos[50] {};
 
-    cargarAlumnos("CarpetaDeDatos/Alumnos.csv",arrAlumnos);
-    cargarCursos("CarpetaDeDatos/Cursos.csv",arrCursos);
-    cargarMatriculas("CarpetaDeDatos/Matricula.csv",arrCursos,arrAlumnos);
-    generarReporte("CarpetaDeReportes/ReporteCursos.txt",arrCursos);
+    cargarAlumnos("Archivos/Alumnos.csv",alumnos);
+    cargarCursos("Archivos/Cursos.csv",cursos);
+    cargarMatriculas("Archivos/Matricula.csv",cursos,alumnos);
+    generarReporte("Reportes/ReporteCursos.txt",cursos);
 
     return 0;
 }
