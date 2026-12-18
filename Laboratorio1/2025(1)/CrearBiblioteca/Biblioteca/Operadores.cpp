@@ -223,3 +223,4 @@ void operator << (ofstream &arch, CadenaCaracteres &cadena) {
 
     arch << cadena.cadena;
 
+}
