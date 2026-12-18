@@ -1,25 +1,15 @@
-#include <iostream>
-#include <fstream>
-
-using namespace std;
-
-#include "biblioteca/operadoresSobrecargados.h"
-#include "biblioteca/estructura.h"
-#include "biblioteca/funciones.h"
-
-#define C 150
+#include "Modulo/Biblioteca/Utilidades.h"
+#include "Modulo/Biblioteca/Funciones.h"
 
 int main() {
-    ifstream archInfraccion;
-    ofstream archReporte;
 
-    int arrDni[C], numConductores;
-    struct CadenaCaracteres arrConductores[C] {};
-    struct CadenaCaracteres arrPlacas[C] {};
+    int dnis[150];
 
-    cargarInfracciones(archInfraccion,arrDni,arrConductores,arrPlacas,numConductores);
-    qsort(arrDni,arrConductores,arrPlacas,0,numConductores-1);
-    reporte(archReporte,arrDni,arrConductores,arrPlacas,numConductores);
+    CadenaCaracteres conductores[150] {};
+    CadenaCaracteres placas[150] {};
+
+    cargarInfracciones(conductores,placas,dnis);
+    reporte(dnis,conductores,placas);
 
     return 0;
 }
