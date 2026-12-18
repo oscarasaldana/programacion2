@@ -45,7 +45,7 @@ char *leerCadenaCaracteres(ifstream &arch, char delimitador) {
 bool operator > (Alumno &alumno, int codigoAlumno) {
 
     if (alumno.codigo == codigoAlumno) return true;
-    else return false;
+    return false;
 
 }
 
@@ -108,7 +108,8 @@ void operator ++ (Curso &curso, int) {
         ptrNoticiaClase1 = new char [strlen(noticiaClase1) + 1];
         strcpy(ptrNoticiaClase1,noticiaClase1);
         curso.tipoFinal = ptrNoticiaClase1;
-    }else {
+    }
+    else {
         ptrNoticiaClase2 = new char [strlen(noticiaClase2) + 1];
         strcpy(ptrNoticiaClase2,noticiaClase2);
         curso.tipoFinal = ptrNoticiaClase2;
