@@ -78,13 +78,14 @@ char *leerCadenaExacta(ifstream &arch, char delimitador) {
 
 }
 
-char *leerCadenaCaracter(ifstream &arch, char delim) {
+char *leerCadenaCaracter(ifstream &arch, char delimitador) {
 
-    char cadena[30], *ptrCadena;
+    char cadena[30];
+    char *ptrCadena;
 
-    arch.getline(cadena,30,delim);
+    arch.getline(cadena,30,delimitador);
     if (arch.eof()) return nullptr;
-    ptrCadena = new char[strlen(cadena) + 1];
+    ptrCadena = new char [strlen(cadena) + 1];
     strcpy(ptrCadena,cadena);
 
     return ptrCadena;
