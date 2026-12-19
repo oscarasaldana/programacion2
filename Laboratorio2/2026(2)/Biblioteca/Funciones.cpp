@@ -308,7 +308,7 @@ void reporteVentas(char ***ventas, char ****detalleVentasTexto, int ***detalleVe
                               detalleVentasValores[a][c][3]
                 ;
                 precioTotal += detalleVentasValores[a][c][0] * detalleVentasValores[a][c][1] *
-                               detalleVentasValores[a][c][4] * (1 - detalleVentasValores[a][c][2] / 100)
+                               detalleVentasValores[a][c][4] * (1 - detalleVentasValores[a][c][2] / 100.00)
                 ;
 
             }
