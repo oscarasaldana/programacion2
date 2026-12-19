@@ -255,7 +255,6 @@ void completarDetalleVentas(char ****&detalleVentasTexto, int ***&detalleVentasV
                 }
             }
         }
-
     }
 
 }
